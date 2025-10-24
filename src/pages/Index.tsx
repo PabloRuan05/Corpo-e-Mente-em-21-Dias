@@ -329,6 +329,7 @@ const Index = () => {
                 <Button 
                   size="lg" 
                   className="w-full bg-primary hover:bg-primary/90 text-primary-foreground text-xl py-8 mb-4"
+                  onClick={() => window.open('https://pay.hotmart.com/seu-link-aqui', '_blank')}
                 >
                   Quero Minha Cópia Agora
                 </Button>
